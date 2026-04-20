@@ -1,0 +1,17 @@
+# Summary
+
+* [接口总览](README.md)
+* [鉴权说明](authentication.md)
+* [模型列表](models.md)
+* [Chat Completions](chat.md)
+* [Responses API](responses.md)
+* [图片接口](images.md)
+* [视频接口](videos.md)
+* [Claude Messages](claude.md)
+* [Gemini 接口](gemini.md)
+* [Embeddings](embeddings.md)
+* [文本补全](completions.md)
+* [音频接口](audio.md)
+* [重排序](rerank.md)
+* [内容审核](moderations.md)
+* [Realtime](realtime.md)
