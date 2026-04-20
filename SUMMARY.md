@@ -1,0 +1,17 @@
+# Summary
+
+* [API Overview](README.md)
+* [Authentication](authentication.md)
+* [Models](models.md)
+* [Chat Completions](chat.md)
+* [Responses API](responses.md)
+* [Images](images.md)
+* [Videos](videos.md)
+* [Claude Messages](claude.md)
+* [Gemini](gemini.md)
+* [Embeddings](embeddings.md)
+* [Completions](completions.md)
+* [Audio](audio.md)
+* [Rerank](rerank.md)
+* [Moderations](moderations.md)
+* [Realtime](realtime.md)
