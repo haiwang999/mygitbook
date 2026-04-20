@@ -15,3 +15,5 @@
 * [Rerank](rerank.md)
 * [Moderations](moderations.md)
 * [Realtime](realtime.md)
+* [Privacy Policy](privacy-policy.md)
+* [Terms of Service](terms-of-service.md)
