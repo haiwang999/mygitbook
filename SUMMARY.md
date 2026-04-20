@@ -15,3 +15,5 @@
 * [重排序](rerank.md)
 * [内容审核](moderations.md)
 * [Realtime](realtime.md)
+* [隐私政策](privacy-policy.md)
+* [服务条款](terms-of-service.md)
