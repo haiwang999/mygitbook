@@ -21,16 +21,16 @@ Compatible with the OpenAI Chat Completions API.
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
-| model | string | yes | 模型 ID |
-| messages | array[Message] | yes | 对话消息列表 |
-| temperature | number | no | 采样温度 |
-| top_p | number | no | 核采样参数 |
-| n | integer | no | 生成数量 |
-| stream | boolean | no | 是否流式响应 |
+| model | string | yes | Model ID |
+| messages | array[Message] | yes | Conversation message list |
+| temperature | number | no | Sampling temperature |
+| top_p | number | no | Nucleus sampling parameter |
+| n | integer | no | Number of generations |
+| stream | boolean | no | Whether to stream the response |
 | stream_options | object | no | - |
-| stop | - | no | 停止序列 |
-| max_tokens | integer | no | 最大生成 Token 数 |
-| max_completion_tokens | integer | no | 最大补全 Token 数 |
+| stop | - | no | Stop sequences |
+| max_tokens | integer | no | Maximum generated token count |
+| max_completion_tokens | integer | no | Maximum completion token count |
 | presence_penalty | number | no | - |
 | frequency_penalty | number | no | - |
 | logit_bias | object | no | - |
@@ -39,7 +39,7 @@ Compatible with the OpenAI Chat Completions API.
 | tool_choice | - | no | - |
 | response_format | object (ResponseFormat) | no | - |
 | seed | integer | no | - |
-| reasoning_effort | string | no | 推理强度 (用于支持推理的模型) |
+| reasoning_effort | string | no | Reasoning effort (for models that support reasoning) |
 | modalities | array[string] | no | - |
 | audio | object | no | - |
 
@@ -47,6 +47,6 @@ Compatible with the OpenAI Chat Completions API.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功创建响应 | ChatCompletionResponse |
-| 400 | 请求参数错误 | ErrorResponse |
-| 429 | 请求频率限制 | ErrorResponse |
+| 200 | Response created successfully | ChatCompletionResponse |
+| 400 | Invalid request parameters | ErrorResponse |
+| 429 | Rate limit exceeded | ErrorResponse |

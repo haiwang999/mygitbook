@@ -18,9 +18,9 @@ Convert audio into text.
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
-| file | string | yes | 音频文件 |
+| file | string | yes | Audio file |
 | model | string | yes | - |
-| language | string | no | ISO-639-1 语言代码 |
+| language | string | no | ISO-639-1 language code |
 | prompt | string | no | - |
 | response_format | string | no | - |
 | temperature | number | no | - |
@@ -30,7 +30,7 @@ Convert audio into text.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功转录 | AudioTranscriptionResponse |
+| 200 | Transcription completed successfully | AudioTranscriptionResponse |
 
 ## Create translation
 
@@ -58,7 +58,7 @@ Translate audio into English text.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功翻译 | AudioTranscriptionResponse |
+| 200 | Translation completed successfully | AudioTranscriptionResponse |
 
 ## Create speech
 
@@ -78,7 +78,7 @@ Convert text into audio.
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
 | model | string | yes | - |
-| input | string | yes | 要转换的文本 |
+| input | string | yes | Text to convert |
 | voice | string | yes | - |
 | response_format | string | no | - |
 | speed | number | no | - |
@@ -87,4 +87,4 @@ Convert text into audio.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功生成音频 | string |
+| 200 | Successfully generated audio | string |

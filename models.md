@@ -21,17 +21,17 @@ The response format is inferred from request headers:
 
 | Name | In | Type | Required | Description |
 | --- | --- | --- | --- | --- |
-| key | query | string | no | Google API Key (用于 Gemini 格式) |
-| x-api-key | header | string | no | Anthropic API Key (用于 Claude 格式) |
-| anthropic-version | header | string | no | Anthropic API 版本 |
-| x-goog-api-key | header | string | no | Google API Key (用于 Gemini 格式) |
+| key | query | string | no | Google API key (for Gemini format) |
+| x-api-key | header | string | no | Anthropic API key (for Claude format) |
+| anthropic-version | header | string | no | Anthropic API version |
+| x-goog-api-key | header | string | no | Google API key (for Gemini format) |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功获取模型列表 | ModelsResponse |
-| 401 | 认证失败 | ErrorResponse |
+| 200 | Model list retrieved successfully | ModelsResponse |
+| 401 | Authentication failed | ErrorResponse |
 
 ## List models in Gemini format
 
@@ -47,4 +47,4 @@ Return the available model list in Gemini API format.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功获取模型列表 | GeminiModelsResponse |
+| 200 | Model list retrieved successfully | GeminiModelsResponse |

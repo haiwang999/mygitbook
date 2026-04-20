@@ -20,13 +20,13 @@ Rerank documents by relevance to the supplied query.
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
 | model | string | yes | - |
-| query | string | yes | 查询文本 |
-| documents | array | yes | 要重排序的文档列表 |
-| top_n | integer | no | 返回前 N 个结果 |
+| query | string | yes | Query text |
+| documents | array | yes | Documents to rerank |
+| top_n | integer | no | Return the top N results |
 | return_documents | boolean | no | - |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功重排序 | RerankResponse |
+| 200 | Rerank completed successfully | RerankResponse |

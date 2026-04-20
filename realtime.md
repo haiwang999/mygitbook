@@ -20,11 +20,11 @@ Example connection URL: `wss://api.example.com/v1/realtime?model=gpt-4o-realtime
 
 | Name | In | Type | Required | Description |
 | --- | --- | --- | --- | --- |
-| model | query | string | no | 要使用的模型 |
+| model | query | string | no | Model to use |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 101 | WebSocket 协议切换 | - |
-| 400 | 请求错误 | ErrorResponse |
+| 101 | WebSocket protocol upgrade | - |
+| 400 | Bad request | ErrorResponse |

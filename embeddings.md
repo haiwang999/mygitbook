@@ -20,12 +20,12 @@ Convert text into vector embeddings.
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
 | model | string | yes | - |
-| input | - | yes | 要嵌入的文本 |
+| input | - | yes | Text to embed |
 | encoding_format | string | no | - |
-| dimensions | integer | no | 输出向量维度 |
+| dimensions | integer | no | Output vector dimensions |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功创建嵌入 | EmbeddingResponse |
+| 200 | Embeddings created successfully | EmbeddingResponse |

@@ -20,17 +20,17 @@ Reference: https://platform.openai.com/docs/api-reference/videos/create
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
-| model | string | no | 模型名称 |
-| prompt | string | no | 提示词 |
-| seconds | string | no | 生成秒数 |
-| input_reference | string | no | 参考图片文件 |
+| model | string | no | Model name |
+| prompt | string | no | Prompt |
+| seconds | string | no | Generation duration in seconds |
+| input_reference | string | no | Reference image file |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功创建视频任务 | object |
-| 400 | 请求参数错误 | ErrorResponse |
+| 200 | Video task created successfully | object |
+| 400 | Invalid request parameters | ErrorResponse |
 
 ## Get video task status
 
@@ -48,14 +48,14 @@ Returns detailed task status information.
 
 | Name | In | Type | Required | Description |
 | --- | --- | --- | --- | --- |
-| task_id | path | string | yes | 视频任务 ID |
+| task_id | path | string | yes | Video task ID |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功获取视频任务状态 | object |
-| 404 | 任务不存在 | ErrorResponse |
+| 200 | Video task status retrieved successfully | object |
+| 404 | Task not found | ErrorResponse |
 
 ## Get video content
 
@@ -73,14 +73,14 @@ This endpoint proxies the video file stream.
 
 | Name | In | Type | Required | Description |
 | --- | --- | --- | --- | --- |
-| task_id | path | string | yes | 视频任务 ID |
+| task_id | path | string | yes | Video task ID |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功获取视频内容 | string |
-| 404 | 视频不存在或未完成 | ErrorResponse |
+| 200 | Video content retrieved successfully | string |
+| 404 | Video does not exist or is not complete | ErrorResponse |
 
 ## Kling text-to-video
 
@@ -101,25 +101,25 @@ Supported models include `kling-v1`, `kling-v1-5`, and more.
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
-| model | string | no | 模型/风格 ID |
-| prompt | string | no | 文本描述提示词 |
-| image | string | no | 图片输入 (URL 或 Base64) |
-| duration | number | no | 视频时长（秒） |
-| width | integer | no | 视频宽度 |
-| height | integer | no | 视频高度 |
-| fps | integer | no | 视频帧率 |
-| seed | integer | no | 随机种子 |
-| n | integer | no | 生成视频数量 |
-| response_format | string | no | 响应格式 |
-| user | string | no | 用户标识 |
-| metadata | object | no | 扩展参数 (如 negative_prompt, style, quality_level 等) |
+| model | string | no | Model or style ID |
+| prompt | string | no | Text prompt |
+| image | string | no | Image input (URL or Base64) |
+| duration | number | no | Video duration (seconds) |
+| width | integer | no | Video width |
+| height | integer | no | Video height |
+| fps | integer | no | Video frame rate |
+| seed | integer | no | Random seed |
+| n | integer | no | Number of videos to generate |
+| response_format | string | no | Response format |
+| user | string | no | User identifier |
+| metadata | object | no | Extended parameters (such as `negative_prompt`, `style`, `quality_level`, etc.) |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功创建视频生成任务 | VideoResponse |
-| 400 | 请求参数错误 | ErrorResponse |
+| 200 | Video generation task created successfully | VideoResponse |
+| 400 | Invalid request parameters | ErrorResponse |
 
 ## Get Kling text-to-video task status
 
@@ -135,14 +135,14 @@ Query the status and result of a Kling text-to-video task.
 
 | Name | In | Type | Required | Description |
 | --- | --- | --- | --- | --- |
-| task_id | path | string | yes | 任务 ID |
+| task_id | path | string | yes | Task ID |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功获取任务状态 | VideoTaskResponse |
-| 404 | 任务不存在 | ErrorResponse |
+| 200 | Task status retrieved successfully | VideoTaskResponse |
+| 404 | Task not found | ErrorResponse |
 
 ## Kling image-to-video
 
@@ -163,25 +163,25 @@ The `image` field accepts either an image URL or Base64-encoded image data.
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
-| model | string | no | 模型/风格 ID |
-| prompt | string | no | 文本描述提示词 |
-| image | string | no | 图片输入 (URL 或 Base64) |
-| duration | number | no | 视频时长（秒） |
-| width | integer | no | 视频宽度 |
-| height | integer | no | 视频高度 |
-| fps | integer | no | 视频帧率 |
-| seed | integer | no | 随机种子 |
-| n | integer | no | 生成视频数量 |
-| response_format | string | no | 响应格式 |
-| user | string | no | 用户标识 |
-| metadata | object | no | 扩展参数 (如 negative_prompt, style, quality_level 等) |
+| model | string | no | Model or style ID |
+| prompt | string | no | Text prompt |
+| image | string | no | Image input (URL or Base64) |
+| duration | number | no | Video duration (seconds) |
+| width | integer | no | Video width |
+| height | integer | no | Video height |
+| fps | integer | no | Video frame rate |
+| seed | integer | no | Random seed |
+| n | integer | no | Number of videos to generate |
+| response_format | string | no | Response format |
+| user | string | no | User identifier |
+| metadata | object | no | Extended parameters (such as `negative_prompt`, `style`, `quality_level`, etc.) |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功创建视频生成任务 | VideoResponse |
-| 400 | 请求参数错误 | ErrorResponse |
+| 200 | Video generation task created successfully | VideoResponse |
+| 400 | Invalid request parameters | ErrorResponse |
 
 ## Get Kling image-to-video task status
 
@@ -197,14 +197,14 @@ Query the status and result of a Kling image-to-video task.
 
 | Name | In | Type | Required | Description |
 | --- | --- | --- | --- | --- |
-| task_id | path | string | yes | 任务 ID |
+| task_id | path | string | yes | Task ID |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功获取任务状态 | VideoTaskResponse |
-| 404 | 任务不存在 | ErrorResponse |
+| 200 | Task status retrieved successfully | VideoTaskResponse |
+| 404 | Task not found | ErrorResponse |
 
 ## Jimeng video generation
 
@@ -226,8 +226,8 @@ The `Action` and `Version` query parameters are required.
 
 | Name | In | Type | Required | Description |
 | --- | --- | --- | --- | --- |
-| Action | query | string | yes | API 操作类型 |
-| Version | query | string | yes | API 版本 |
+| Action | query | string | yes | API action type |
+| Version | query | string | yes | API version |
 
 ### Request Body
 
@@ -235,16 +235,16 @@ The `Action` and `Version` query parameters are required.
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
-| req_key | string | no | 请求类型标识 |
-| prompt | string | no | 文本描述 |
-| binary_data_base64 | array[string] | no | Base64 编码的图片数据 |
+| req_key | string | no | Request type identifier |
+| prompt | string | no | Text description |
+| binary_data_base64 | array[string] | no | Base64-encoded image data |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功处理请求 | object |
-| 400 | 请求参数错误 | ErrorResponse |
+| 200 | Request processed successfully | object |
+| 400 | Invalid request parameters | ErrorResponse |
 
 ## Create video generation task
 
@@ -265,25 +265,25 @@ Returns a task ID that can be used with the GET status endpoint.
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
-| model | string | no | 模型/风格 ID |
-| prompt | string | no | 文本描述提示词 |
-| image | string | no | 图片输入 (URL 或 Base64) |
-| duration | number | no | 视频时长（秒） |
-| width | integer | no | 视频宽度 |
-| height | integer | no | 视频高度 |
-| fps | integer | no | 视频帧率 |
-| seed | integer | no | 随机种子 |
-| n | integer | no | 生成视频数量 |
-| response_format | string | no | 响应格式 |
-| user | string | no | 用户标识 |
-| metadata | object | no | 扩展参数 (如 negative_prompt, style, quality_level 等) |
+| model | string | no | Model or style ID |
+| prompt | string | no | Text prompt |
+| image | string | no | Image input (URL or Base64) |
+| duration | number | no | Video duration (seconds) |
+| width | integer | no | Video width |
+| height | integer | no | Video height |
+| fps | integer | no | Video frame rate |
+| seed | integer | no | Random seed |
+| n | integer | no | Number of videos to generate |
+| response_format | string | no | Response format |
+| user | string | no | User identifier |
+| metadata | object | no | Extended parameters (such as `negative_prompt`, `style`, `quality_level`, etc.) |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功创建视频生成任务 | VideoResponse |
-| 400 | 请求参数错误 | ErrorResponse |
+| 200 | Video generation task created successfully | VideoResponse |
+| 400 | Invalid request parameters | ErrorResponse |
 
 ## Get video generation task status
 
@@ -305,11 +305,11 @@ Task status values:
 
 | Name | In | Type | Required | Description |
 | --- | --- | --- | --- | --- |
-| task_id | path | string | yes | 任务 ID |
+| task_id | path | string | yes | Task ID |
 
 ### Responses
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功获取任务状态 | VideoTaskResponse |
-| 404 | 任务不存在 | ErrorResponse |
+| 200 | Task status retrieved successfully | VideoTaskResponse |
+| 404 | Task not found | ErrorResponse |

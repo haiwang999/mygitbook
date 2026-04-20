@@ -34,4 +34,4 @@ Create a text completion from the supplied prompt.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功创建响应 | CompletionResponse |
+| 200 | Response created successfully | CompletionResponse |

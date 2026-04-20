@@ -17,8 +17,8 @@ The request must include the `anthropic-version` header.
 
 | Name | In | Type | Required | Description |
 | --- | --- | --- | --- | --- |
-| anthropic-version | header | string | yes | Anthropic API 版本 |
-| x-api-key | header | string | no | Anthropic API Key (可选，也可使用 Bearer Token) |
+| anthropic-version | header | string | yes | Anthropic API version |
+| x-api-key | header | string | no | Anthropic API key (optional, Bearer token can also be used) |
 
 ### Request Body
 
@@ -45,4 +45,4 @@ The request must include the `anthropic-version` header.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功创建响应 | ClaudeResponse |
+| 200 | Response created successfully | ClaudeResponse |

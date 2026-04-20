@@ -21,7 +21,7 @@ Supports multi-turn conversations, tool calls, reasoning, and more.
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
 | model | string | yes | - |
-| input | - | no | 输入内容，可以是字符串或消息数组 |
+| input | - | no | Input content, which can be a string or an array of messages |
 | instructions | string | no | - |
 | max_output_tokens | integer | no | - |
 | temperature | number | no | - |
@@ -37,7 +37,7 @@ Supports multi-turn conversations, tool calls, reasoning, and more.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功创建响应 | ResponsesResponse |
+| 200 | Response created successfully | ResponsesResponse |
 
 ## Compact conversation (OpenAI Responses API)
 
@@ -57,7 +57,7 @@ OpenAI Responses API endpoint for compacting long conversations.
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
 | model | string | yes | - |
-| input | - | no | 输入内容，可以是字符串或消息数组 |
+| input | - | no | Input content, which can be a string or an array of messages |
 | instructions | string | no | - |
 | previous_response_id | string | no | - |
 
@@ -65,4 +65,4 @@ OpenAI Responses API endpoint for compacting long conversations.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功压缩对话 | ResponsesCompactionResponse |
+| 200 | Conversation compacted successfully | ResponsesCompactionResponse |

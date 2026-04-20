@@ -26,4 +26,4 @@ Check whether text content violates usage policies.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功审核 | ModerationResponse |
+| 200 | Moderation completed successfully | ModerationResponse |

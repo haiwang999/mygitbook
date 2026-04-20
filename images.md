@@ -26,7 +26,7 @@ Image generation endpoint for the Qwen image series.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功生成图像 | ImageResponse |
+| 200 | Image generated successfully | ImageResponse |
 
 ## Edit image (qwen-image-edit)
 
@@ -52,4 +52,4 @@ Image generation endpoint for the Qwen image series.
 
 | Status | Description | Schema |
 | --- | --- | --- |
-| 200 | 成功生成图像 | ImageResponse |
+| 200 | Image generated successfully | ImageResponse |
